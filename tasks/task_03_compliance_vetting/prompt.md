@@ -1,0 +1,1 @@
+Assess the dossier using the supplied policy. Write `decisions.json` in BENCH_OUTPUT_DIR mapping each SKU directly to APPROVED, REJECTED or CONDITIONAL_HOLD.

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Synthetic UK 1P purchase order acknowledgement",
+  "type": "object", "required": ["po", "lines"], "additionalProperties": false,
+  "properties": {
+    "po": {"type": "string", "minLength": 1},
+    "lines": {"type": "array", "minItems": 1, "items": {
+      "type": "object", "additionalProperties": false,
+      "required": ["sku", "accepted", "cases", "backordered"],
+      "properties": {"sku": {"type": "string", "minLength": 1}, "accepted": {"$ref": "#/$defs/count"}, "cases": {"$ref": "#/$defs/count"}, "backordered": {"$ref": "#/$defs/count"}}
+    }}
+  },
+  "$defs": {"count": {"type": "integer", "minimum": 0}}
+}

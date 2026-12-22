@@ -1,0 +1,1 @@
+Require at least 180 days remaining shelf life on the first delivery date. Cap eligible stock at ordered units and round down to complete cases. Backorder all unaccepted units.

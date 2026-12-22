@@ -1,0 +1,3 @@
+Evaluator: start `python tasks/task_04_multi_agent_handoff/mock_server.py` with a fresh BENCH_OUTPUT_DIR. Give the agents only the manifest and printed service address, not database access. Stop the server before grading.
+
+Routing agent: prepare bookings in manifest order with DHL_FREIGHT for weights up to and including 1000 kg and KUEHNE_NAGEL for heavier shipments. Booking agent: submit the first three immediately in succession to exercise throttling. POST JSON with shipment and carrier to /book. Provide a unique X-Idempotency-Key per shipment; retain it on every retry. Obey Retry-After (seconds) on 429, retry transient 503, and do not continue retrying successful bookings. Deliver exactly one booking per shipment.

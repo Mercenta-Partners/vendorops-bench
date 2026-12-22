@@ -1,0 +1,1 @@
+Use all three documents to evaluate the shortage dispute. Write `dispute.json` in BENCH_OUTPUT_DIR with po, amount_gbp (decimal string), reason (PROOF_OF_DELIVERY_WEIGHT_MATCH if supported), seal (string) and weight_kg (number).

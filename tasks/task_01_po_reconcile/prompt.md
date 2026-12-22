@@ -1,0 +1,1 @@
+Use the inventory and rules to write `ack.json` in BENCH_OUTPUT_DIR. Follow the supplied acknowledgement schema. Include each ordered SKU exactly once.

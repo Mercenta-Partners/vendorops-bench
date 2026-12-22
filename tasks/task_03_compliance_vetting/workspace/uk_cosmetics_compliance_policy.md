@@ -1,0 +1,1 @@
+Synthetic distributor policy for this task only. Reject without both active UK SCPN notification and a physical UK Responsible Person address. Otherwise place on conditional hold if the Letter of Authorization expires less than 12 months from review. Approve only when all checks pass.
